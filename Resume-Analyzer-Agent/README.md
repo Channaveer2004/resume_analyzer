@@ -1,13 +1,12 @@
 # README.md
 
-# Resume Analyzer + LinkedIn/Naukri Job Fetcher + MCP Server
+# Resume Analyzer
 
 This project allows you to:
 
 - Upload a Resume (PDF)
-- Analyze Resume Summary, Skill Gaps, and Future Roadmap using EURI AI
-- Auto-fetch matching jobs from LinkedIn and Naukri using Apify
-- Wrap the job fetch functions into a FastMCP Server for integration with external tools like Claude Desktop, MCP Inspector, etc.
+- Analyze Resume Summary, Skill Gaps, and Future Roadmap using grok AI
+
 
 # 💪 Full Setup Instructions
 
@@ -71,46 +70,6 @@ APIFY_API_TOKEN=your_real_apify_api_token_here
 streamlit run app.py
 ```
 
-## 6. Run MCP Server (FastMCP)
-
-```bash
-python mcp_server.py
-```
-
-## 7. Test MCP Server (Optional)
-
-Install MCP Inspector:
-
-```bash
-npm install -g @modelcontextprotocol/inspector
-```
-
-Run the Inspector:
-
-```bash
-npx @modelcontextprotocol/inspector python mcp_server.py
-```
-
-# 🚀 UV-Based Project Setup (Optional)
-
-```bash
-uv init mcp-server-demo
-cd mcp-server-demo
-uv add "mcp[cli]"
-```
-
-To manually install MCP CLI:
-
-```bash
-pip install "mcp[cli]"
-```
-
-Running standalone MCP locally:
-
-```bash
-uv run mcp
-```
-
 # 📆 Project Structure
 
 ```plaintext
@@ -127,20 +86,16 @@ resume_job_fetcher_project/
 | Component              | Technology                       |
 | :--------------------- | :------------------------------- |
 | Resume Analysis        | EURI AI (GPT-4.1-nano)           |
-| Job Fetching           | Apify (LinkedIn + Naukri Actors) |
 | Frontend               | Streamlit                        |
-| MCP Server             | FastMCP                          |
 | Environment Management | Conda / UV                       |
-| Inspector Tool         | MCP Inspector                    |
 
 # 📃 Important Links
 
-- [EURI API Documentation](https://api.euron.one/docs)
+- [GROQ API Documentation]([https://api.euron.one/docs](https://console.groq.com/))
 - [Apify API Documentation](https://docs.apify.com/)
-- [FastMCP GitHub](https://github.com/modelcontextprotocol/fastmcp)
 - [Streamlit Documentation](https://docs.streamlit.io/)
 - [UV Installation Guide](https://docs.astral.sh/uv/getting-started/installation/#__tabbed_1_2)
-- [MCP Inspector GitHub](https://github.com/modelcontextprotocol/inspector)
+
 
 # 🔫 Quick Commands Summary
 
@@ -150,13 +105,12 @@ resume_job_fetcher_project/
 | Activate Env         | `conda activate resume_fetcher_env`                                         |
 | Install Packages     | `pip install -r requirements.txt` or `uv pip install -r requirements.txt` |
 | Run App              | `streamlit run app.py`                                                      |
-| Run MCP Server       | `python mcp_server.py`                                                      |
-| Launch MCP Inspector | `npx @modelcontextprotocol/inspector python mcp_server.py`                  |
+
 
 # 💪 Conclusion
 
-- Resume Analyzer + Live Job Fetcher using AI 🚀
-- Fully ready MCP tool server integration
+- Resume Analyzer 
 - Modular, scalable, and professional setup
 
-# 🚀 Let's Build Smarter Applications Faster with AI, Apify, MCP & Streamlit!
+# 🚀 Let's Build Smarter Applications Faster with AI, groq, M & Streamlit!
+
